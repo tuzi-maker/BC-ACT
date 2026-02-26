@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.venv/
+.env
+.envrc
+
+# ManiSkill / training artifacts
+*_ep*.mp4
+*_state_curves.png
+*_summary.json
+*_model.pt
+*_dataset.npz
+*_compare.png
+*_diagnostics.png
+*_traj_*.mp4
+*_traj_*.h5
+*.h5
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
