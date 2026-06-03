@@ -1,6 +1,8 @@
-# bc-act (ManiSkill StackCube)
+# BC-ACT: Behavior Cloning and ACT Practice on ManiSkill StackCube
 
-本目录用于搭建 StackCube-v1 的仿真训练与评估基线，作为 VLA/真机前的稳定流程验证。
+This repository is a robotics imitation learning portfolio project built around the ManiSkill `StackCube-v1` task. It compares simple behavior cloning baselines and prepares the code structure for future ACT / LeRobot integration.
+
+The goal is not to upload large checkpoints or private datasets, but to show a clean, reproducible robot learning workflow: simulation baseline, heuristic data collection, BC training, evaluation, experiment logging, and GitHub-based project management.
 
 ## 目标
 
